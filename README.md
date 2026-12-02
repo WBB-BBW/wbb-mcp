@@ -103,7 +103,7 @@ codex mcp add WBB --env CREATIVE_WORKSPACE=/absolute/path/wbb-data -- /bin/sh /a
 4. 获取`get_review_packet`，客户端**实际打开图片**并记录`record_visual_review`。未看过不能填通过，技术检查也不代表用户认可。
 5. 使用`package_delivery`或`package_vector`打包。按ID返修会创建子版本，不覆盖父任务。
 
-完整[工具一览](docs/tools.md)、[架构与边界](docs/architecture.md)、[开发与验证](CONTRIBUTING.md)。
+了解[矢量重建原理](docs/vector-reconstruction.md)，或查看[工具一览](docs/tools.md)、[架构与边界](docs/architecture.md)和[开发与验证](CONTRIBUTING.md)。
 
 ## 实现范围
 
