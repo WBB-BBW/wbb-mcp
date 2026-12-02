@@ -19,6 +19,15 @@
 
 **客户端负责看参考、设计决策、生成/准备素材和视觉复核。** 本服务不内置生图模型，不自动把任意图片拆成可编辑对象，不恢复原作者源文件。图层内的位图材质仍是位图。
 
+## 实际案例
+
+<table>
+<tr><td width="33%"><img src="docs/cases/fruit-poster.jpg" alt="淡彩果盘海报" /></td><td width="33%"><img src="docs/cases/bouquet-poster.jpg" alt="蓝橙花束淡彩插画" /></td><td width="33%"><img src="docs/cases/city-vector.jpg" alt="蓝橙城市矢量重建" /></td></tr>
+<tr><td>淡彩果盘 · 位图分层与返修</td><td>蓝橙花束 · 分层淡彩插画</td><td>蓝橙城市 · 原生矢量与渐变</td></tr>
+</table>
+
+[查看案例的制作方式、检查结果和限制](docs/cases/README.md)。以上是私人环境中的历史制作记录；城市矢量的渐变修复尚未合入公开版，不能将案例当作公开版完整原生验收。
+
 ## 环境
 
 - Python 3.11以上，推荐3.12；推荐用[uv](https://docs.astral.sh/uv/)安装。
