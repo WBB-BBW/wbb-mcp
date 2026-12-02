@@ -42,6 +42,8 @@
 <tr><td>荧光艺术字 · 逐字分组</td><td>蓝橙城市 · 原生矢量与渐变</td><td>音乐横幅 · 超宽矢量</td></tr>
 <tr><td><img src="docs/cases/dream-halftone-poster.jpg" alt="梦想半调矢量海报" /></td><td><img src="docs/cases/forest-elf-vector.jpg" alt="红发森林精灵矢量插画" /></td><td><img src="docs/cases/lettering-bloom.jpg" alt="BLOOM 荧光艺术字" /></td></tr>
 <tr><td>梦想半调海报 · 文字与纹理分层</td><td>森林精灵 · 渐变与矢量颗粒</td><td>BLOOM 艺术字 · 逐字分层</td></tr>
+<tr><td><img src="docs/cases/lettering-wangdong.jpg" alt="WANGDONG 荧光艺术字" /></td><td><img src="docs/cases/lettering-cwj.jpg" alt="CWJ 荧光艺术字" /></td><td></td></tr>
+<tr><td>WANGDONG · 长文案字效</td><td>CWJ · 短文案字效</td><td></td></tr>
 </table>
 
 [查看案例的制作方式、检查结果和限制](docs/cases/README.md)。以上是私人环境中的历史制作记录；城市矢量的渐变修复尚未合入公开版，不能将案例当作公开版完整原生验收。
