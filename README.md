@@ -28,6 +28,13 @@
 <tr><td>荧光艺术字 · 逐字分组</td><td colspan="2">音乐横幅 · 超宽矢量</td></tr>
 </table>
 
+**照片到插画：制作前后对比**
+
+<table>
+<tr><th>果盘参考照片</th><th>果盘淡彩海报</th><th>花束参考照片</th><th>花束淡彩插画</th></tr>
+<tr><td><img src="docs/cases/fruit-reference.jpg" alt="果盘参考照片" /></td><td><img src="docs/cases/fruit-poster.jpg" alt="果盘淡彩海报" /></td><td><img src="docs/cases/bouquet-reference.jpg" alt="花束参考照片" /></td><td><img src="docs/cases/bouquet-poster.jpg" alt="花束淡彩插画" /></td></tr>
+</table>
+
 [查看案例的制作方式、检查结果和限制](docs/cases/README.md)。以上是私人环境中的历史制作记录；城市矢量的渐变修复尚未合入公开版，不能将案例当作公开版完整原生验收。
 
 ## 环境
