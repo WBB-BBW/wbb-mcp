@@ -28,11 +28,19 @@
 <tr><td><img src="docs/cases/fruit-reference.jpg" alt="果盘参考照片" /></td><td><img src="docs/cases/fruit-poster.jpg" alt="果盘淡彩海报" /></td><td><img src="docs/cases/bouquet-reference.jpg" alt="花束参考照片" /></td><td><img src="docs/cases/bouquet-poster.jpg" alt="花束淡彩插画" /></td></tr>
 </table>
 
+### 更多海报案例
+
+<table>
+<tr><th>芭乐参考照片</th><th>芭乐淡彩海报</th><th>苹果果盘参考照片</th><th>餐桌淡彩海报</th></tr>
+<tr><td><img src="docs/cases/guava-reference.jpg" alt="芭乐参考照片" /></td><td><img src="docs/cases/guava-poster.jpg" alt="芭乐有点甜淡彩海报" /></td><td><img src="docs/cases/apple-star-reference.jpg" alt="苹果果盘参考照片" /></td><td><img src="docs/cases/apple-star-poster.jpg" alt="把星星摆上餐桌淡彩海报" /></td></tr>
+</table>
+
 ### 其他案例：文字与矢量
 
 <table>
 <tr><td width="33%"><img src="docs/cases/lettering-shipp.jpg" alt="逐字分组的荧光艺术字" /></td><td width="33%"><img src="docs/cases/city-vector.jpg" alt="蓝橙城市矢量重建" /></td><td width="33%"><img src="docs/cases/music-banner.jpg" alt="音乐现场超宽矢量横幅" /></td></tr>
 <tr><td>荧光艺术字 · 逐字分组</td><td>蓝橙城市 · 原生矢量与渐变</td><td>音乐横幅 · 超宽矢量</td></tr>
+<tr><td><img src="docs/cases/dream-halftone-poster.jpg" alt="梦想半调矢量海报" /></td><td colspan="2">梦想半调海报 · 文字与纹理分层</td></tr>
 </table>
 
 [查看案例的制作方式、检查结果和限制](docs/cases/README.md)。以上是私人环境中的历史制作记录；城市矢量的渐变修复尚未合入公开版，不能将案例当作公开版完整原生验收。
